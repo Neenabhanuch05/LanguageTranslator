@@ -1,0 +1,65 @@
+Here are the commands to run this project locally in VS Code:
+npm install
+npm run dev
+Here are sample inputs you can paste into the Algorithm Input panel:
+
+1. Sum of two numbers
+
+START
+READ A, B
+C = A + B
+WRITE C
+END
+2. Find maximum (IF/ELSE)
+
+START
+READ A, B
+IF A > B THEN
+  MAX = A
+ELSE
+  MAX = B
+ENDIF
+WRITE MAX
+END
+3. Sum from 1 to N (FOR loop)
+
+START
+READ N
+SUM = 0
+FOR I = 1 TO N
+  SUM = SUM + I
+ENDFOR
+WRITE SUM
+END
+4. Factorial (WHILE loop)
+
+START
+READ N
+FACT = 1
+I = 1
+WHILE I <= N DO
+  FACT = FACT * I
+  I = I + 1
+ENDWHILE
+WRITE FACT
+END
+5. Even or Odd
+
+START
+READ N
+R = N - (N / 2) * 2
+IF R = 0 THEN
+  WRITE N
+ELSE
+  WRITE N
+ENDIF
+END
+6. Multiplication table
+
+START
+READ N
+FOR I = 1 TO 10
+  P = N * I
+  WRITE P
+ENDFOR
+END
